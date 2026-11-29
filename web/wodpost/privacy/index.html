@@ -36,7 +36,7 @@
 
 <main class="caja">
   <h1>Wodpost privacy policy</h1>
-  <p><strong>Last updated:</strong> 28 November 2026</p>
+  <p><strong>Last updated:</strong> 29 November 2026</p>
 
   <p>Wodpost reads the photo of your box's whiteboard, builds a workout card for your stories and keeps your WODs. There are no accounts and no sign-up: your history stays on your phone (for each board read in the cloud we keep the photo, the reading and your rating; if you're 18 or over, also a random app identifier and your approximate area, which you can delete in Settings; sections 4.4 and 4.5). We fund it with ads served by Google and with Premium, an optional purchase. This page explains what data is used, why, and how you decide.</p>
 
@@ -66,6 +66,7 @@
         <tr><td data-label="What">Technical and advertising data when there are ads</td><td data-label="Where it's stored">Collected by Google</td><td data-label="Does it reach us?">We don't see it individually</td></tr>
         <tr><td data-label="What">Ad install measurement (Android only, 18 or over, with your consent)</td><td data-label="Where it's stored">Received by AppsFlyer and, through it, TikTok and Meta</td><td data-label="Does it reach us?">We don't see your individual data, only total installs (section 5.5)</td></tr>
         <tr><td data-label="What">Technical data when checking for app updates (Android; not in the App Store version for iPhone)</td><td data-label="Where it's stored">Received by Expo</td><td data-label="Does it reach us?">We don't see it individually</td></tr>
+        <tr><td data-label="What">Videos you upload for AI video</td><td data-label="Where it's stored">Cloudflare (and a few still frames to Anthropic)</td><td data-label="Does it reach us?">Deleted within 24 h; the video after 7 days. If you agree to training (Android, 18 or over): a copy where only you appear, 12 months, in the EU (sections 4.9 and 4.10)</td></tr>
       </tbody>
     </table>
   </div>
@@ -147,6 +148,24 @@
   <h3>4.8 Suggestions and bugs ("Tell us")</h3>
   <p>If you use "Tell us", we receive your text, the screenshots you choose, the type of message, the app version, the system and the language. We don't link it to your identifier. We use it only to improve Wodpost and delete it after 90 days. Basis: our legitimate interest in fixing the app (Art. 6(1)(f) GDPR). If you are under 14, you can only send text.</p>
 
+  <h3 id="video-ia">4.9 Automatic AI video (optional)</h3>
+  <p>If you use "AI video", you upload up to 3 clips of your workout to our service on <strong>Cloudflare</strong> (Cloudflare, Inc.). There, a program detects body posture to count your reps and edits a vertical video. We don't use facial recognition or identify anyone: posture points are only used for counting and are discarded when the job ends, unless you agree to training (section 4.10). To pick the best moments, we send a few still frames from your clips, reduced and without device data, to <strong>Anthropic</strong> (Anthropic, PBC), whose AI model Claude analyses them. Anthropic doesn't train its models on them and deletes them <strong>within 30 days</strong>, unless it needs them longer to investigate a breach of its usage policy or the law requires it.</p>
+  <p><strong>How long:</strong> we delete your clips as soon as the video is ready (24 hours at most) and the final video after <strong>7 days</strong>. You can delete it sooner with "Delete my data" in Settings.</p>
+  <p><strong>Legal basis:</strong> providing the service you request (Art. 6(1)(b) GDPR). If other people appear in your clips, we process their image only to edit your video, without identifying or storing them, based on our legitimate interest in providing the service with minimal data (Art. 6(1)(f)). As we can't know who they are, we inform them through this policy. Sharing the video on your social networks is your choice, and it is your responsibility to have permission from anyone who appears.</p>
+  <p><strong>Processors and transfers:</strong> Cloudflare and Anthropic act as processors under contract (Art. 28 GDPR), with European Commission standard contractual clauses (and, for Cloudflare, the EU-US Data Privacy Framework) for transfers to the US.</p>
+  <p><strong>Age:</strong> not available to users under 14. On Android, users aged 14 to 17 can only use it with Premium.</p>
+
+  <h3 id="video-ia-entreno">4.10 Training the AI video (optional, Android only, 18 or over)</h3>
+  <p>On Android, AI video is still learning: it may miscount or cut in the wrong place, and you can fix it. You can use it <strong>for free if you let us use your clips to train it</strong>, or with <strong>Premium</strong> without sharing anything (the same video and the same number of videos). The manual editor stays free and uploads nothing.</p>
+  <p><strong>What we keep if you agree:</strong> when your video is edited, we keep a copy of your clips where <strong>only you appear</strong>, with your face blurred, no sound and no location metadata, at reduced quality. The image is cropped to your area and the rest is blacked out. We only keep the parts where we are sure it is you and nobody else is nearby; the other parts are removed (not stored), and if too little is left or anything fails, we keep nothing from that clip. We check samples by hand: if we still see someone else, we delete that copy. We also keep your posture points, the cuts and reps you correct, your rating of the video (👍/👎, what went wrong and how many reps you did) and proof that you agreed (text version and date).</p>
+  <p><strong>What for:</strong> only to train and test the Wodpost video editor (detecting cuts and counting reps). We don't use it to recognise anyone or to draw conclusions about your health, we don't combine it with your whiteboards or your calorie data, and we don't sell or give it to anyone. <strong>It is never sent to Anthropic.</strong></p>
+  <p><strong>How and where:</strong> it is linked to a random, encrypted code for your installation, not to your name. It is stored on <strong>Cloudflare</strong> (processor, EU storage) for <strong>12 months</strong> at most.</p>
+  <p><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR), given with a separate checkbox that starts unticked.</p>
+  <p><strong>Withdrawing:</strong> anytime, in Settings &gt; "Use my clips to train the editor", with one tap, and you keep the videos already made. From then on we store nothing more and delete what we kept within <strong>30 days</strong>, including our training copies. Withdrawing doesn't affect what we did before (Art. 7(3) GDPR). Models already trained don't keep your clips or allow them to be rebuilt, so they are not deleted; future training no longer uses your data. "Delete my data" also deletes it, and so does changing your age to under 18.</p>
+  <p><strong>Proof that you agreed</strong> (encrypted code, text version and dates, nothing from your clips) is kept while your permission is active and for up to 3 years after you withdraw it, restricted, only so we can prove it if there is a complaint.</p>
+  <p><strong>If you uninstall the app:</strong> first save your code from Settings &gt; "My data code" and email hola@mosaicolab.app to ask for a copy or deletion. Otherwise it is deleted automatically after 12 months.</p>
+  <p><strong>Ratings without training:</strong> if you use the video with Premium and don't agree, your 👍/👎 is only counted in the anonymous statistics (section 7), without your clips or any code.</p>
+
   <h2>5. Ads</h2>
   <h3>5.1 When there are ads</h3>
   <ul>
@@ -196,6 +215,7 @@
     <li><strong>Apple (iPhone) or Google Play (Android) handles payment.</strong> We <strong>don't see</strong> your name, account or payment details (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>, <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</li>
     <li>The app stores your purchase status and its proof (Apple's signed receipt or the Google Play purchase token) on your phone and checks it with the store, including when you tap "Restore purchases". On Android, the token is sent only to our reading service, which asks Google Play only to confirm your Premium is active; we don't log it, don't use it for anything else and share it with no one except Google Play, which issued it. To limit daily usage we keep, for 24 hours at most, an irreversible fingerprint of the token (not the token). We don't use any third-party purchase service.</li>
     <li><strong>Cancelling and refunds:</strong> in your Apple account settings or in Google Play &gt; Payments &amp; subscriptions &gt; Subscriptions. The store handles refunds: Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>; Google Play from its order history.</li>
+    <li>On Android, Premium includes AI video without sharing your clips, with the same number of videos as the free option (section 4.10).</li>
     <li><strong>Legal basis:</strong> performing what you bought (Art. 6(1)(b) GDPR).</li>
   </ul>
 
@@ -222,6 +242,7 @@
     <li><strong>Under 14:</strong> there is no cloud reading or dictation and no ad or measurement SDK is started: no consent form, no tracking prompt, no ads. The only thing that can reach us is what you choose to send in "Tell us": your text (no screenshots) and the technical details in section 4.8. On Android, the update check in section 8 works the same at any age. You can type your workouts in yourself. No purchases are offered; only "Restore purchases".</li>
     <li><strong>14 to 17:</strong> cloud reading, always non-personalized ads, no Apple tracking prompt and no install measurement (section 5.5). For purchases, the same plans as 18 or over (annual or monthly subscription, or one-time purchase), with no offers that pop up on their own; if you start the free trial, the app reminds you before the charge (section 6).</li>
     <li><strong>Ad content:</strong> we ask Google for PG at most (may need parental guidance): these are not "for all ages" ads, and Google's filter isn't perfect. If you see something inappropriate, write to us with a screenshot.</li>
+    <li>Free AI video in exchange for training is only available to users aged 18 or over (section 4.10).</li>
     <li>We comply with applicable child-protection and data-protection laws. If you're a parent or guardian and believe a child's data was processed, write to us.</li>
   </ul>
 
@@ -237,7 +258,7 @@
   </ul>
 
   <h2>11. Security</h2>
-  <p>We have no accounts and don't keep your name with your workouts. The photo travels encrypted (HTTPS), our service doesn't keep your IP and what we keep (section 4.4) is encrypted at rest in Cloudflare storage (AES-256), carries no location or photo metadata, and is only visible to our team. App data is protected by your phone's security.</p>
+  <p>We have no accounts and don't keep your name with your workouts. The photo travels encrypted (HTTPS), our service doesn't keep your IP and what we keep (section 4.4) is encrypted at rest in Cloudflare storage (AES-256), carries no location or photo metadata, and is only visible to our team. Training copies are stored separately, in the EU, with no public access and only for the team. App data is protected by your phone's security.</p>
 
   <h2>12. Changes to this policy</h2>
   <p>If we change something important, we'll update this page, change the date above and, if your consent is needed, ask again in the app.</p>
