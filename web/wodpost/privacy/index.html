@@ -36,7 +36,7 @@
 
 <main class="caja">
   <h1>Wodpost privacy policy</h1>
-  <p><strong>Last updated:</strong> 2 December 2026</p>
+  <p><strong>Last updated:</strong> 6 December 2026</p>
   <p><strong>iPhone and Android:</strong> this policy covers both apps. Anything that exists only on Android is marked "Android only" and <strong>is not in the iPhone app on the App Store</strong>.</p>
 
   <p>Wodpost reads the photo of your box's whiteboard, builds a workout card for your stories and keeps your WODs. There are no accounts and no sign-up: your history stays on your phone (for each board read in the cloud we keep the photo, the reading and your rating; if you're 18 or over, also a random app identifier and your approximate area, which you can delete in Settings; sections 4.4 and 4.5). We fund it with ads served by Google and with Premium, an optional purchase. This page explains what data is used, why, and how you decide.</p>
@@ -68,6 +68,7 @@
         <tr><td data-label="What">Ad install measurement (Android only, 18 or over, with your consent)</td><td data-label="Where it's stored">Received by AppsFlyer and, through it, TikTok and Meta</td><td data-label="Does it reach us?">We don't see your individual data, only total installs (section 5.5)</td></tr>
         <tr><td data-label="What">Technical data when checking for app updates (Android; not in the App Store version for iPhone)</td><td data-label="Where it's stored">Received by Expo</td><td data-label="Does it reach us?">We don't see it individually</td></tr>
         <tr><td data-label="What">Videos you upload for AI video (Android; on iPhone, only in test versions)</td><td data-label="Where it's stored">Cloudflare (and a few still frames to Anthropic)</td><td data-label="Does it reach us?">Original clips: when the video is made (4 h at most). Video, trimmed clips, plan and, with Original sound, the sound: 7 days (iPhone test versions: until you delete it; under 18, 30 days). If you agree to training (Android, 18 or over): a copy where only you appear, 12 months, in the EU (sections 4.9 and 4.10)</td></tr>
+        <tr><td data-label="What">AI Coach 14-day summary and answers (only if you ask, Android)</td><td data-label="Where it's stored">Goes through our Cloudflare service to Anthropic</td><td data-label="Does it reach us?">We don't keep it; Anthropic, 30 days at most (section 4.11)</td></tr>
       </tbody>
     </table>
   </div>
@@ -173,6 +174,20 @@
   <p><strong>If you uninstall the app:</strong> first save your code from Settings &gt; "My data code" and email hola@mosaicolab.app to ask for a copy or deletion. Otherwise it is deleted automatically after 12 months.</p>
   <p><strong>Ratings without training:</strong> if you use the video with Premium and don't agree, your 👍/👎 is only counted in the anonymous statistics (section 7), without your clips or any code.</p>
 
+  <h3 id="coach-ia">4.11 AI WOD: "AI Coach" (optional, Android only, 14 or over)</h3>
+  <p>In "What should I do today?" you can ask an AI to suggest a workout for today. Nothing is sent until you ask and accept the "Before we suggest a WOD" notice.</p>
+  <p><strong>What your phone sends.</strong> Your phone works out a summary of your last 14 days: how many workouts you did, how many times you trained each muscle group, days since each movement type (pull, push, legs…), formats, average length, the movements you do most and which ones have a logged load, without the weights. It sends it with today's answers (time, place, intensity, what you feel like and what you'd rather skip, without asking why), the language, the unit (kg or lb) and, if you ask for another one, the movements of the previous WOD so they aren't repeated. We don't send your full workouts, your results, photos, your name, your age or your calorie data.</p>
+  <p><strong>Who receives it.</strong> Our service on Cloudflare checks it and forwards it to Anthropic so its AI, Claude, can write the WOD. Anthropic only gets the summary and the answers, with no identifier. The loads you see in the WOD are added by your phone from your history: the weights never leave your phone.</p>
+  <p><strong>What we keep.</strong> Neither the summary nor the WOD. To count your free WOD of the week and the usage limits, our service receives your installation's random code and, if you have Premium, your Google Play purchase receipt, which is checked with Google and not stored. We only keep counters with an encrypted fingerprint (HMAC) of that data. The fingerprint key is created at random for each day, week or month and is deleted with its counters: weekly ones on Monday at 00:00 (UTC), daily ones at midnight (UTC) and monthly ones on the 1st. To stop abuse we use your network (IP address) in memory only, without storing it.</p>
+  <p><strong>Free and Premium.</strong> 1 free WOD per week on each installation. If the free allowance for everyone runs out one day, we tell you and you don't use yours; if the failure is ours, you don't either. With Premium, up to 5 WODs a day and 40 a month. The AI Coach is in testing: it may change or stop being offered.</p>
+  <p><strong>Anthropic</strong> doesn't train its models on this data and deletes it within 30 days, unless it needs it to investigate a breach of its usage policies or the law requires it.</p>
+  <p><strong>Legal basis.</strong> The service you request (Art. 6(1)(b) GDPR) and, in case the summary were considered health data, your explicit consent (Art. 9(2)(a)), which you can withdraw at any time in Settings ("AI WOD"); withdrawing doesn't affect what was already sent. The counters, to provide the service with its limits (Art. 6(1)(b)) and to prevent abuse (Art. 6(1)(f)).</p>
+  <p><strong>Processors and transfers.</strong> Cloudflare, Inc. and Anthropic, PBC, under contract (Art. 28 GDPR). They may process data in the U.S.: Standard Contractual Clauses and, for Cloudflare, also the EU-U.S. Data Privacy Framework.</p>
+  <p><strong>Profiling.</strong> The summary analyses your training habits to suggest something, but it makes no decisions with legal or similarly significant effects (Art. 22 GDPR): you decide whether to do it.</p>
+  <p><strong>Age.</strong> Only 14 or over. Under 14, or without answering the age question, it doesn't appear.</p>
+  <p><strong>It's AI.</strong> The WOD is a general AI-generated suggestion: it can get things wrong and it isn't medical advice. Scale as you need and stop if anything hurts.</p>
+  <p><strong>Statistics.</strong> We count AI Coach steps with no identifier (section 7).</p>
+
   <h2>5. Ads</h2>
   <h3>5.1 When there are ads</h3>
   <ul>
@@ -242,7 +257,8 @@
     <li>whether you reach the free reading limit and whether you watch the ad to get one more;</li>
     <li>whether you fill in or skip the calorie details (only whether you filled in each one, never the value);</li>
     <li>whether you allow camera and notification access when the app asks;</li>
-    <li>whether you come back on the following days.</li>
+    <li>whether you come back on the following days;</li>
+    <li>for the AI Coach (section 4.11), per day and with no identifier: how often its card is seen and opened, how many WODs are suggested (with or without history) and done ("I'll do it"), how many results are logged (never the result), how many installations ask for a second WOD within 14 days (a one-off signal per installation) and how many people see the Premium screen or start the trial from the coach. The AI Coach service on Cloudflare keeps it for 90 days, and it is turned off with the same switch in Settings.</li>
   </ul>
   <p>Each note carries only that, whether you use iPhone or Android, and the app version. The daily note also carries the week you installed the app and how many days have passed. We never send what you write, your photos, your weights or your workouts, or any identifier of you or your phone, and we don't keep your IP. We keep it on Cloudflare, which processes it only on our behalf, for 3 months, and look at it added up by day. We use it only to see what gets used, where people get stuck and how ads affect use, so we can improve Wodpost. We never link it to your boards or other data, we don't use it to show you ads or personalise anything, and we don't give it to anyone. Your phone keeps, only for this, the day you first opened the app (13 months at most) and which one-time notes were already sent. Legal basis: our legitimate interest in improving the app (art. 6(1)(f) GDPR). You can turn it off anytime in Settings &gt; "Send anonymous usage stats": sending stops immediately.</p>
 
@@ -256,6 +272,7 @@
     <li><strong>14 to 17:</strong> cloud reading, always non-personalized ads, no Apple tracking prompt and no install measurement (section 5.5). For purchases, the same plans as 18 or over (annual or monthly subscription, or one-time purchase), with no offers that pop up on their own; if you start the free trial, the app reminds you before the charge (section 6).</li>
     <li><strong>Ad content:</strong> we ask Google for PG at most (may need parental guidance): these are not "for all ages" ads, and Google's filter isn't perfect. If you see something inappropriate, write to us with a screenshot.</li>
     <li>On Android, free AI video in exchange for training is only available to users aged 18 or over (section 4.10).</li>
+    <li>The AI Coach (section 4.11) isn't available under 14.</li>
     <li>We comply with applicable child-protection and data-protection laws. If you're a parent or guardian and believe a child's data was processed, write to us.</li>
   </ul>
 

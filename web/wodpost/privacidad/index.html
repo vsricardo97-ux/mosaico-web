@@ -36,7 +36,7 @@
 
 <main class="caja">
   <h1>Política de privacidad de Wodpost</h1>
-  <p><strong>Última actualización:</strong> 2 de diciembre de 2026</p>
+  <p><strong>Última actualización:</strong> 6 de diciembre de 2026</p>
   <p><strong>iPhone y Android:</strong> esta política cubre las dos apps. Lo que solo existe en Android lleva la etiqueta «solo Android» y <strong>no está en la app de iPhone de la App Store</strong>.</p>
 
   <p>Wodpost lee la foto de la pizarra de tu box, te prepara la tarjeta del entreno para tus historias y guarda tus WODs. No hay cuentas ni registro: tu historial se queda en tu móvil (de cada pizarra leída en la nube guardamos la foto, la lectura y tu nota; si tienes 18 o más, también un identificador aleatorio de la app y tu zona aproximada, y lo puedes borrar en Ajustes; secciones 4.4 y 4.5). La financiamos con anuncios que sirve Google y con Premium, una compra opcional. Aquí te contamos qué datos se usan, para qué y cómo decides tú.</p>
@@ -68,6 +68,7 @@
         <tr><td data-label="Qué">Medición de instalaciones de anuncios (solo Android, 18 o más, con tu consentimiento)</td><td data-label="Dónde se guarda">La recibe AppsFlyer y, a través de él, TikTok y Meta</td><td data-label="¿Nos llega a nosotros?">No vemos tus datos individuales, solo el total de instalaciones (sección 5.5)</td></tr>
 <tr><td data-label="Qué">Datos técnicos al buscar actualizaciones de la app (Android; no en la versión de iPhone de la App Store)</td><td data-label="Dónde se guarda">Los recibe Expo</td><td data-label="¿Nos llega a nosotros?">No los vemos de forma individual</td></tr>
         <tr><td data-label="Qué">Vídeos que subes para el vídeo con IA (Android; en iPhone, solo en versiones de prueba)</td><td data-label="Dónde se guarda">Cloudflare (y algunas imágenes fijas a Anthropic)</td><td data-label="¿Nos llega a nosotros?">Clips originales: al montar el vídeo (4 h como mucho). Vídeo, clips recortados, plan y, con «Sonido original», el sonido: 7 días (iPhone de pruebas: hasta que lo borres; menores, 30 días). Si aceptas el entrenamiento (Android, 18 o más): copia en la que solo sales tú, 12 meses, en la UE (secciones 4.9 y 4.10)</td></tr>
+        <tr><td data-label="Qué">Resumen de 14 días y respuestas del Coach IA (solo si lo pides, Android)</td><td data-label="Dónde se guarda">Pasa por nuestro servicio en Cloudflare hasta Anthropic</td><td data-label="¿Nos llega a nosotros?">No lo guardamos; Anthropic, 30 días como mucho (sección 4.11)</td></tr>
       </tbody>
     </table>
   </div>
@@ -173,6 +174,20 @@
   <p><strong>Si desinstalas la app:</strong> guarda antes tu código en Ajustes &gt; «Mi código de datos» y escríbenos a hola@mosaicolab.app para pedir una copia o el borrado. Si no, se borra solo a los 12 meses.</p>
   <p><strong>Valoraciones sin entrenamiento:</strong> si usas el vídeo con Premium y no aceptas, tu 👍/👎 solo se cuenta en las estadísticas anónimas (sección 7), sin tus clips ni ningún código.</p>
 
+  <h3 id="coach-ia">4.11 WOD con IA: «Coach IA» (opcional, solo Android, 14 o más)</h3>
+  <p>En «¿Qué hago hoy?» puedes pedir que una IA te proponga un entreno para hoy. No se envía nada hasta que lo pides y aceptas el aviso «Antes de proponerte un WOD».</p>
+  <p><strong>Qué envía tu móvil.</strong> Tu móvil calcula un resumen de tus últimos 14 días: cuántos entrenos has hecho, cuántas veces has trabajado cada grupo muscular, los días sin cada tipo de movimiento (tirón, empuje, piernas…), formatos, duración media, los movimientos que más haces y con cuáles tienes una carga apuntada, sin los kilos. Lo envía junto con tus respuestas de hoy (tiempo, sitio, intensidad, qué te apetece y lo que prefieres no hacer, sin preguntarte el motivo), el idioma, la unidad (kg o lb) y, si pides otro, los movimientos del WOD anterior para no repetirlos. No se envían tus entrenos completos, tus resultados, fotos, tu nombre, tu edad ni tus datos para las calorías.</p>
+  <p><strong>Quién lo recibe.</strong> Nuestro servicio en Cloudflare lo comprueba y lo reenvía a Anthropic para que su IA, Claude, escriba el WOD. A Anthropic solo le llegan el resumen y las respuestas, sin ningún identificador. Las cargas que ves en el WOD las pone tu móvil a partir de tu historial: los kilos no salen de tu móvil.</p>
+  <p><strong>Qué guardamos.</strong> Ni el resumen ni el WOD. Para contar tu WOD gratis de la semana y los topes de uso, nuestro servicio recibe el código aleatorio de tu instalación y, si tienes Premium, el justificante de compra de Google Play, que se comprueba con Google sin guardarlo. Solo guardamos contadores con una huella cifrada (HMAC) de esos datos. La clave de la huella se crea al azar para cada día, semana o mes y se borra con sus contadores: los de la semana, el lunes a las 00:00 (UTC); los del día, a medianoche (UTC); y los del mes, el día 1. Para frenar abusos usamos tu red (dirección IP) solo en memoria, sin guardarla.</p>
+  <p><strong>Gratis y Premium.</strong> 1 WOD gratis por semana en cada instalación. Si un día se acaba el cupo gratis de todos, te lo decimos y no gastas el tuyo; si el fallo es nuestro, tampoco. Con Premium, hasta 5 WODs al día y 40 al mes. El Coach IA está en pruebas: puede cambiar o dejar de ofrecerse.</p>
+  <p><strong>Anthropic</strong> no entrena sus modelos con estos datos y los borra en 30 días como mucho, salvo que los necesite para investigar un incumplimiento de sus normas de uso o que lo exija la ley.</p>
+  <p><strong>Base legal.</strong> El servicio que pides (art. 6.1.b RGPD) y, por si el resumen se considerara un dato de salud, tu consentimiento explícito (art. 9.2.a), que puedes retirar cuando quieras en Ajustes («WOD con IA»); retirarlo no afecta a lo que ya se envió. Los contadores, para darte el servicio con sus topes (art. 6.1.b) y para evitar abusos (art. 6.1.f).</p>
+  <p><strong>Encargados y transferencias.</strong> Cloudflare, Inc. y Anthropic, PBC, con contrato (art. 28 RGPD). Pueden tratar datos en EE. UU.: cláusulas contractuales tipo y, en Cloudflare, también el Marco de Privacidad de Datos UE-EE. UU.</p>
+  <p><strong>Perfilado.</strong> El resumen analiza tus hábitos de entreno para proponerte algo, pero no toma decisiones con efectos jurídicos ni parecidos (art. 22 RGPD): tú decides si lo haces.</p>
+  <p><strong>Edad.</strong> Solo con 14 años o más. Por debajo, o sin responder a la pregunta de edad, no aparece.</p>
+  <p><strong>Es IA.</strong> El WOD es una sugerencia general generada por IA: puede equivocarse y no es consejo médico. Escala lo que necesites y, si algo te duele, para.</p>
+  <p><strong>Estadísticas.</strong> Contamos pasos del Coach IA sin identificador (sección 7).</p>
+
   <h2>5. Anuncios</h2>
   <h3>5.1 Cuándo hay anuncios</h3>
   <ul>
@@ -241,7 +256,8 @@
     <li>si llegas al tope de lecturas gratis y si ves el anuncio para conseguir una más;</li>
     <li>si rellenas o te saltas los datos para las calorías (solo si rellenaste cada uno, nunca el valor);</li>
     <li>si das o no permiso de cámara y de avisos cuando la app te lo pide;</li>
-    <li>si vuelves los días siguientes.</li>
+    <li>si vuelves los días siguientes;</li>
+    <li>del Coach IA (sección 4.11), por día y sin identificador: cuántas veces se ve y se abre su tarjeta, cuántos WODs se proponen (con historial o sin él) y cuántos se hacen («Lo hago»), cuántos resultados se apuntan (nunca el resultado), cuántas instalaciones piden un segundo WOD en 14 días (un aviso único por instalación) y cuántas personas ven la pantalla de Premium o empiezan la prueba desde el coach. Lo guarda el servicio del Coach IA en Cloudflare durante 90 días y se apaga con el mismo interruptor de Ajustes.</li>
   </ul>
   <p>Cada aviso lleva solo ese dato, si usas iPhone o Android y la versión de la app. El aviso diario lleva además la semana en que instalaste la app y los días que han pasado. Nunca enviamos lo que escribes, tus fotos, tus pesos ni tus entrenos, ni ningún identificador tuyo o de tu móvil, y no guardamos tu IP. Lo guardamos en Cloudflare, que lo trata solo por encargo nuestro, durante 3 meses, y lo miramos sumado por día. Solo lo usamos para ver qué se usa, dónde se atasca la gente y cómo afectan los anuncios, y así mejorar Wodpost. Nunca lo unimos a tus pizarras ni a otros datos, no lo usamos para mostrarte anuncios ni para personalizar nada y no se lo damos a nadie. En tu móvil se guarda, solo para esto, el día en que abriste la app por primera vez (13 meses como mucho) y qué avisos de una sola vez ya se enviaron. Base: nuestro interés legítimo en mejorar la app (art. 6.1.f RGPD). Puedes apagarlo cuando quieras en Ajustes &gt; «Enviar estadísticas anónimas de uso»: deja de enviarse al momento.</p>
 
@@ -255,6 +271,7 @@
     <li><strong>De 14 a 17:</strong> nube, anuncios siempre no personalizados, sin aviso de rastreo de Apple y sin medición de instalaciones (sección 5.5). En compras, los mismos planes que con 18 o más (suscripción anual, mensual o pago único), sin ofertas que aparezcan solas; si empiezas la prueba gratis, la app te avisa antes del cobro (sección 6).</li>
     <li><strong>Contenido de los anuncios:</strong> pedimos a Google como mucho la categoría <strong>PG</strong> (puede requerir la orientación de los padres): no son anuncios «para todos los públicos». El filtro de Google no es perfecto. Si ves algo inapropiado, escríbenos con una captura.</li>
     <li>En Android, el vídeo con IA gratis a cambio de entrenar solo está disponible para mayores de 18 (sección 4.10).</li>
+    <li>El Coach IA (sección 4.11) no está disponible por debajo de 14 años.</li>
     <li>Cumplimos la normativa de protección de menores y de datos aplicable. Si eres padre, madre o tutor y crees que se han tratado datos de un menor, escríbenos.</li>
   </ul>
 
