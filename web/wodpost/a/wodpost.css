@@ -548,3 +548,8 @@ h3 { font-size: 22px; line-height: 1.15; font-weight: 700; letter-spacing: -.01e
 @media (max-width: 760px) {
   .puertas-ver { margin-bottom: 20px; }
 }
+
+/* Insignia oficial de pre-pedido (la pone preorder.js cuando hay enlace). Apple: no modificarla ni animarla. */
+.insignia-preorder { display: inline-flex; align-items: center; min-height: 56px; }
+.insignia-preorder img { display: block; height: 56px; width: auto; }
+.insignia-preorder:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
