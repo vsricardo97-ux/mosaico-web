@@ -1,0 +1,304 @@
+<!doctype html>
+<!-- Pendiente de revisión profesional: este texto lo redactó Lola (no es abogada). Base: web/tesela/privacidad/ y, en mosaico-games, docs/legal/pizarra-legal.md, docs/legal/pizarra-lectura-nube.md y el código de apps/pizarra y servicios/lectura-pizarra (23-10-2026). Versión en inglés: /wodpost/android/privacy/ (si cambias una, cambia la otra). Revisar antes de publicar la app: que la build coincide (nube, anuncios, compras y actualizaciones de Expo). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Wodpost para Android | Mosaico Lab</title>
+<link rel="icon" href="/wodpost/a/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/wodpost/a/favicon.png?v=3" sizes="32x32" type="image/png">
+<link rel="icon" href="/wodpost/a/favicon-48.png?v=3" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/wodpost/a/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/wodpost/a/wodpost.webmanifest">
+<meta name="description" content="Qué datos usa Wodpost, para qué y cómo decides tú.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="canonical" href="https://mosaicolab.app/wodpost/android/privacidad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mosaico Lab">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Política de privacidad de Wodpost | Mosaico Lab">
+<meta property="og:description" content="Qué datos usa Wodpost, para qué y cómo decides tú.">
+<meta property="og:url" content="https://mosaicolab.app/wodpost/android/privacidad/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/estilo.css">
+<link rel="stylesheet" href="/wodpost/a/legal.css">
+<link rel="alternate" hreflang="en" href="/wodpost/android/privacy/">
+</head>
+<body>
+<header class="sitio">
+  <div class="caja">
+    <a class="marca" href="/wodpost/"><img src="/wodpost/a/favicon-48.png" width="30" height="30" alt="">Wodpost</a>
+    <nav>
+      <a href="/wodpost/android/privacy/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="caja">
+  <h1>Política de privacidad de Wodpost</h1>
+  <p><strong>Última actualización:</strong> 6 de diciembre de 2026</p>
+  <p><strong>iPhone y Android:</strong> esta política cubre las dos apps. Lo que solo existe en Android lleva la etiqueta «solo Android» y <strong>no está en la app de iPhone de la App Store</strong>.</p>
+
+  <p>Wodpost lee la foto de la pizarra de tu box, te prepara la tarjeta del entreno para tus historias y guarda tus WODs. No hay cuentas ni registro: tu historial se queda en tu móvil (de cada pizarra leída en la nube guardamos la foto, la lectura y tu nota; si tienes 18 o más, también un identificador aleatorio de la app y tu zona aproximada, y lo puedes borrar en Ajustes; secciones 4.4 y 4.5). La financiamos con anuncios que sirve Google y con Premium, una compra opcional. Aquí te contamos qué datos se usan, para qué y cómo decides tú.</p>
+
+  <h2>1. Quién es el responsable</h2>
+  <ul>
+    <li><strong>Responsable del tratamiento:</strong> Ricardo Verdú Sánchez (Mosaico Lab)</li>
+    <li><strong>Correo de privacidad:</strong> <a href="mailto:hola@mosaicolab.app">hola@mosaicolab.app</a></li>
+    <li><strong>Web:</strong> <a href="https://mosaicolab.app">https://mosaicolab.app</a></li>
+  </ul>
+  <p>El resto de datos del titular están en el <a href="/aviso-legal/">aviso legal</a>. No tenemos delegado de protección de datos porque no estamos obligados (artículo 37 del RGPD y artículo 34 de la LOPDGDD).</p>
+
+  <h2>2. Resumen rápido</h2>
+  <div class="tabla">
+    <table>
+      <thead>
+        <tr><th>Qué</th><th>Dónde se guarda</th><th>¿Nos llega a nosotros?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-label="Qué">Tus entrenos, resultados, notas, ajustes y estilos de tarjeta</td><td data-label="Dónde se guarda">Solo en tu móvil</td><td data-label="¿Nos llega a nosotros?">No</td></tr>
+        <tr><td data-label="Qué">Tu peso (opcional, para estimar calorías)</td><td data-label="Dónde se guarda">En el Llavero de tu iPhone y, con 18 o más, con tus pizarras guardadas solo si eliges «Sí, enviar estos 4 datos» (§4.5)</td><td data-label="¿Nos llega a nosotros?">Solo si eliges «Sí, enviar estos 4 datos» (con 18 o más)</td></tr>
+        <tr><td data-label="Qué">Tu franja de edad</td><td data-label="Dónde se guarda">Solo en tu móvil</td><td data-label="¿Nos llega a nosotros?">No</td></tr>
+        <tr><td data-label="Qué">La foto de la pizarra, al leerla</td><td data-label="Dónde se guarda">Pasa por nuestro servicio en Cloudflare hasta Anthropic</td><td data-label="¿Nos llega a nosotros?">Sí: la foto, lo leído y tu nota, sin tu nombre ni tu cuenta (secciones 4.4 y 4.5)</td></tr>
+        <tr><td data-label="Qué">Tu voz o el texto del entreno, si eliges «Por voz o texto»</td><td data-label="Dónde se guarda">La voz pasa a texto en nuestro servicio en Cloudflare; el texto va hasta Anthropic</td><td data-label="¿Nos llega a nosotros?">No guardamos el audio; sí el entreno que sale y, con 18 o más, el texto (lo escrito o lo transcrito), sin tu nombre ni tu cuenta (sección 4.6)</td></tr>
+        <tr><td data-label="Qué">Un identificador aleatorio de la instalación, para contar las lecturas gratis</td><td data-label="Dónde se guarda">En tu iPhone; nuestro servicio lo usa para contar</td><td data-label="¿Nos llega a nosotros?">Para contar, solo cifrado y durante el día; el saldo de créditos, cifrado y hasta 90 días sin uso (sección 4.3). Con 18 o más, también junto a tus pizarras, con tu zona aproximada y, si los rellenas, sexo, año de nacimiento y nivel; lo borras en Ajustes (sección 4.5)</td></tr>
+        <tr><td data-label="Qué">Tu mensaje de «Cuéntanos» y las capturas que elijas</td><td data-label="Dónde se guarda">Pasan por nuestro servicio en Cloudflare</td><td data-label="¿Nos llega a nosotros?">Sí, sin tu identificador; los borramos a los 90 días (sección 4.8)</td></tr>
+        <tr><td data-label="Qué">Tus compras de Premium</td><td data-label="Dónde se guarda">En tu móvil y en Apple o Google Play</td><td data-label="¿Nos llega a nosotros?">Solo el justificante de Apple o el identificador de compra de Google Play al leer en la nube (sección 6)</td></tr>
+        <tr><td data-label="Qué">Datos técnicos y de publicidad cuando hay anuncios</td><td data-label="Dónde se guarda">Los recoge Google</td><td data-label="¿Nos llega a nosotros?">No los vemos de forma individual</td></tr>
+        <tr><td data-label="Qué">Medición de instalaciones de anuncios (solo Android, 18 o más, con tu consentimiento)</td><td data-label="Dónde se guarda">La recibe AppsFlyer y, a través de él, TikTok y Meta</td><td data-label="¿Nos llega a nosotros?">No vemos tus datos individuales, solo el total de instalaciones (sección 5.5)</td></tr>
+<tr><td data-label="Qué">Datos técnicos al buscar actualizaciones de la app (Android; no en la versión de iPhone de la App Store)</td><td data-label="Dónde se guarda">Los recibe Expo</td><td data-label="¿Nos llega a nosotros?">No los vemos de forma individual</td></tr>
+        <tr><td data-label="Qué">Vídeos que subes para el vídeo con IA (Android; en iPhone, solo en versiones de prueba)</td><td data-label="Dónde se guarda">Cloudflare (y algunas imágenes fijas a Anthropic)</td><td data-label="¿Nos llega a nosotros?">Clips originales: al montar el vídeo (4 h como mucho). Vídeo, clips recortados, plan y, con «Sonido original», el sonido: 7 días (iPhone de pruebas: hasta que lo borres; menores, 30 días). Si aceptas el entrenamiento (Android, 18 o más): copia en la que solo sales tú, 12 meses, en la UE (secciones 4.9 y 4.10)</td></tr>
+        <tr><td data-label="Qué">Resumen de 14 días y respuestas del Coach IA (solo si lo pides, Android)</td><td data-label="Dónde se guarda">Pasa por nuestro servicio en Cloudflare hasta Anthropic</td><td data-label="¿Nos llega a nosotros?">No lo guardamos; Anthropic, 30 días como mucho (sección 4.11)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3. Datos que se quedan en tu móvil</h2>
+  <ul>
+    <li><strong>Tus entrenos:</strong> los WODs leídos o escritos a mano, los que guardas «para otro día», tus resultados (tiempos, rondas, cargas), tus notas y la fecha.</li>
+    <li><strong>Peso (opcional):</strong> solo si lo escribes para ver unas calorías estimadas (una media aproximada, con «~» y «est.»). Se guarda en el <strong>Llavero solo de este iPhone</strong>: no va a la copia de iCloud ni a otros dispositivos. Con 18 o más, también se envía con tus pizarras guardadas (ver §4.5). Puedes borrarlo en Ajustes.</li>
+    <li><strong>Ajustes y preferencias:</strong> unidades, estilo de la tarjeta, fondo elegido la última vez, cifras que sueles elegir y similares.</li>
+    <li><strong>Edad:</strong> la franja que eliges (menos de 14, de 14 a 17, o 18 o más). Solo la franja, nunca tu fecha de nacimiento.</li>
+    <li><strong>Lecturas gratis:</strong> cuántas te quedan hoy, en el Llavero del iPhone, para que no se pierdan al reinstalar la app.</li>
+    <li><strong>Fotos:</strong> la foto de la pizarra se borra del móvil cuando acaba la lectura. La foto o el vídeo de fondo los eliges tú del carrete o de la cámara; la app usa una copia temporal mientras montas la tarjeta.</li>
+  </ul>
+  <p><strong>Base legal:</strong> es lo necesario para que la app funcione como pides (artículo 6.1.b del RGPD), y guardarlo en el dispositivo es estrictamente necesario para el servicio (artículo 22.2 de la LSSI). Nosotros no tenemos acceso a estos datos.</p>
+  <p><strong>Cuánto tiempo:</strong> hasta que los borres o borres la app. Si usas la copia de seguridad de iCloud, Apple puede incluir tus entrenos en ella según tus ajustes (el peso no).</p>
+  <p><strong>Compartir:</strong> si compartes la tarjeta (en Instagram, por la hoja de compartir o guardándola en Fotos), tú eliges dónde va. Al compartir en Instagram, la imagen o el vídeo pasan a Instagram por el portapapeles del iPhone y se aplica la política de Meta. Nosotros no recibimos nada.</p>
+
+  <h2>4. Lectura de la pizarra en la nube</h2>
+  <h3>4.1 Qué pasa con la foto</h3>
+  <p>Antes de la primera lectura te lo explicamos y te pedimos permiso. Al leer, Wodpost envía la foto de la pizarra, <strong>reducida y sin ubicación ni datos del dispositivo</strong>, a nuestro servicio en <strong>Cloudflare</strong> (Cloudflare, Inc.), que la reenvía a <strong>Anthropic</strong> (Anthropic, PBC) para que su modelo de IA Claude lea el entreno. <strong>Nuestro servicio guarda la foto, lo leído y tu nota para mejorar la lectura, sin tu nombre ni tu cuenta</strong> (secciones 4.4 y 4.5). Anthropic solo la lee: no entrena sus modelos con ella y borra su copia en <strong>30 días como mucho</strong>, salvo que la necesite más tiempo para investigar un abuso de su política de uso o lo exija la ley. Del resultado solo pasa a datos el entreno (secciones, movimientos y cifras): <strong>nunca nombres ni resultados de otras personas</strong>.</p>
+  <p>En la pizarra puede haber nombres de otras personas: por eso te pedimos que recortes la zona de tu entreno. Si en una foto sale tu nombre y quieres ejercer tus derechos, escríbenos.</p>
+
+  <h3>4.2 Base legal y encargados</h3>
+  <ul>
+    <li><strong>Tu foto:</strong> la prestación del servicio que pides (artículo 6.1.b del RGPD).</li>
+    <li><strong>Nombres de otras personas que puedan salir en la pizarra:</strong> nuestro interés legítimo en leer tu entreno y mejorar la lectura con el mínimo de datos (artículo 6.1.f). Nunca se extraen ni pasan a ningún dato; pueden seguir visibles en la foto guardada (sección 4.4).</li>
+    <li><strong>Anthropic y Cloudflare</strong> actúan como encargados del tratamiento, con contrato (artículo 28) y cláusulas contractuales tipo de la Comisión Europea (y, en Cloudflare, el Marco de Privacidad de Datos UE-EE. UU.) para la transferencia a Estados Unidos. Políticas: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a> y <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</li>
+  </ul>
+
+  <h3>4.3 Cómo contamos las lecturas</h3>
+  <ul>
+    <li><strong>Sin Premium:</strong> tienes <strong>1 lectura gratis al día</strong> y otra por cada vídeo con recompensa que veas (con un máximo diario). Para contarlas, la app crea un <strong>identificador aleatorio de la instalación</strong> (no es tu Apple ID, ni el identificador de publicidad, ni nada tuyo) y lo guarda en el Llavero del iPhone. Nuestro servicio lo convierte en un código cifrado con una clave que cambia cada día y <strong>lo borra todo a medianoche (UTC)</strong>, clave incluida: no podemos saber quién eres ni relacionar un día con otro.</li>
+    <li><strong>En Android, con el reparto semanal de lecturas gratis:</strong> tienes <strong>3 lecturas gratis por semana</strong> y 1 más al día por cada vídeo con recompensa que veas (con un máximo diario). Esto sustituye al contador diario de arriba. Para contarlas, nuestro servicio guarda, junto al código cifrado de tu identificador de instalación, <strong>cuántas lecturas gratis llevas esa semana y el lunes (UTC) en que empezó</strong>. Se borra a los <strong>90 días sin usar la app</strong> o cuando pulsas «Borrar mis datos» en Ajustes. No guarda tus fotos ni tus entrenos.</li>
+    <li><strong>Pack de vídeos con IA (Android, 18 o más):</strong> si compras el pack, guardamos, con el código cifrado de tu instalación (no el identificador en claro), cuántos vídeos has comprado y gastado y una huella irreversible de cada compra, para darte lo que has pagado (artículo 6.1.b del RGPD). Se borra con «Borrar mis datos». Aparte, guardamos la huella de cada compra canjeada, sin ningún dato tuyo, durante 5 años, para que no se canjee dos veces (artículo 6.1.f). Los vídeos del pack van con esta instalación: si borras tus datos o la app, se pierden y no se devuelven.</li>
+    <li><strong>Créditos (sin Premium, 14 o más):</strong> puedes ganar créditos (como mucho 3) al ver un vídeo o al guardar tu entreno del día, y usarlos en una lectura extra (1 crédito) o un estilo Premium (3 créditos, como mucho uno a la semana). Para llevar tu saldo guardamos en nuestro servicio (Cloudflare) un código cifrado de tu identificador de instalación, el saldo, la fecha del último estilo pagado con créditos y una huella cifrada de tu último entreno guardado. Para darte el crédito del día enviamos tu entreno escrito a mano (movimientos, reps, carga o tiempo y formato; nunca peso corporal ni calorías). Lo comprobamos al momento y no lo guardamos. Si no usas la app en <strong>90 días</strong>, lo borramos, y también al tocar «Borrar mis datos». Base legal: la prestación del servicio (artículo 6.1.b del RGPD).</li>
+    <li><strong>Para evitar abusos</strong> usamos <strong>DeviceCheck</strong> de Apple, que comprueba que la petición viene de un iPhone real sin identificarte.</li>
+    <li><strong>Con Premium:</strong> en iPhone la app envía el justificante de compra firmado por Apple; en Android, el identificador de tu compra de Google Play (el «token de compra»). Nuestro servicio lo comprueba con Apple o con Google Play y cuenta tus lecturas del día con el mismo código cifrado que se borra a medianoche.</li>
+    <li><strong>Base legal:</strong> la prestación del servicio (artículo 6.1.b del RGPD); crear el identificador y guardarlo en el iPhone es necesario para el servicio que pides (artículo 22.2 de la LSSI).</li>
+  </ul>
+  <p>Si no quieres usar la nube, puedes escribir el entreno a mano.</p>
+
+  <h3>4.4 Guardamos tus pizarras para mejorar la lectura</h3>
+  <p>Cuando lees una pizarra en la nube, guardamos en nuestro servicio (Cloudflare) <strong>la foto que se leyó</strong> (recortada y sin ubicación), <strong>lo que entendió la app</strong> y la <strong>nota de 1 a 5</strong> que le pongas a la lectura. También anotamos si sacaste la tarjeta de esa pizarra hacia Instagram, Compartir o Guardar (el botón, el tipo de fondo y la plataforma; nunca a quién la mandas). En mayores de 18 guardamos además <strong>una copia de la tarjeta final</strong>, solo la tarjeta y sin tu foto de fondo, junto a esa pizarra, para ver en qué corriges lo que leyó la app. Te lo decimos en la app.</p>
+  <ul>
+    <li><strong>Sin tu nombre ni tu cuenta:</strong> no guardamos tu nombre, cuenta ni IP. De menores de 18, ningún identificador. Con 18 o más, cada pizarra lleva además lo que cuenta la sección 4.5.</li>
+    <li><strong>Para qué:</strong> medir y mejorar la lectura y nuestros productos, y elaborar estadísticas agregadas y anónimas (sección 4.7). Lo guardado en sí solo lo ve nuestro equipo. Podemos volver a pasar alguna foto por Anthropic para probar mejoras.</li>
+    <li><strong>Cuánto tiempo:</strong> no hay un plazo fijo de borrado: se guardan mientras nos sirvan para esos fines, o hasta que lo pidas (sección 10). Si algún día quisiéramos usar tus datos de otra forma, te lo pediremos antes.</li>
+    <li><strong>Menores:</strong> de menores de 18 no guardamos la foto, solo lo leído (sin personas).</li>
+    <li><strong>Base legal:</strong> nuestro interés legítimo en mejorar la lectura (artículo 6.1.f del RGPD). Lo hemos ponderado con tus derechos: sin nombre ni cuenta, la foto va recortada y sin ubicación, nadie fuera del equipo la ve y, con 18 o más, puedes borrar lo que la une a ti (sección 4.5).</li>
+    <li><strong>Si no quieres que se guarde:</strong> escribe el entreno a mano en vez de hacer la foto. Para pedir que borremos una foto (por ejemplo, si sale tu nombre), escríbenos con el día y la hora aproximada.</li>
+    <li><strong>Reportes y nombres revisados:</strong> si pones 1 o 2 estrellas y pulsas «Enviar», nos llega además lo que corregiste y tu comentario. Si confirmas o cambias el nombre de un ejercicio en duda, nos llega solo ese nombre. Los guardamos mientras nos sirvan para mejorar la lectura; como no llevan identificador, para borrar uno escríbenos con el día y la hora aproximada.</li>
+    <li><strong>Lista de movimientos:</strong> para mantenerla al día, la app descarga una lista pública desde nuestro servicio en Cloudflare. No enviamos identificador ni foto; Cloudflare ve tu IP como en cualquier conexión. Los nombres de ejercicio confirmados por varios usuarios se comprueban con la IA de Anthropic y una búsqueda web, y pasan a la lista pública de movimientos. Un nombre no debería contener datos personales; si aparece uno, lo borramos.</li>
+  </ul>
+
+  <h3>4.5 Identificador, zona y datos para las calorías (18 o más)</h3>
+  <p>Desde la versión de noviembre de 2026, si tienes <strong>18 años o más</strong>, cada pizarra que guardamos (sección 4.4) lleva también:</p>
+  <ul>
+    <li><strong>El identificador aleatorio de la instalación</strong> (el de la sección 4.3): no es tu Apple ID, ni tu cuenta de Google, ni el identificador de publicidad. Sirve para unir tus pizarras entre sí y para poder borrarlas si nos lo pides.</li>
+    <li><strong>Tu zona aproximada:</strong> el país, la región y la ciudad que nuestro proveedor (Cloudflare) deduce de la conexión (puede no ser exacta). Nunca el GPS ni la IP.</li>
+    <li><strong>Si los rellenas para las calorías y eliges «Sí, enviar estos 4 datos»:</strong> peso, sexo, año de nacimiento y cómo entrenas (empezando, a menudo o compitiendo). Son opcionales y, para estimar las calorías, se quedan en tu móvil. El envío es un permiso aparte, apagado de serie: si no eliges «Sí, enviar estos 4 datos» o apagas las calorías, no se envían.</li>
+  </ul>
+  <ul>
+    <li><strong>Para qué:</strong> mejorar la lectura y Wodpost (por ejemplo, qué entrenos y formatos son más comunes por país, edad o nivel) y afinar las calorías. Estos datos, uno a uno, solo los ve nuestro equipo: no los vendemos ni los cedemos. Sí pueden formar parte de las estadísticas agregadas y anónimas de la sección 4.7. Si algún día quisiéramos usar tus datos de otra forma, te lo pediremos antes.</li>
+    <li><strong>Base legal:</strong> el identificador y la zona, nuestro interés legítimo en mejorar el servicio (artículo 6.1.f del RGPD), con derecho a oponerte y borrarlos cuando quieras. Peso, sexo, año de nacimiento y nivel, tu consentimiento al elegir «Sí, enviar estos 4 datos», con el aviso al lado (artículos 6.1.a y 9.2.a), que retiras cambiando a «No, gracias» en Ajustes › Calorías o borrándolos. Si cambias a «No, gracias», dejamos de recibirlos; para quitar los que ya se enviaron, usa «Borrar mis datos».</li>
+    <li><strong>Cuánto tiempo:</strong> mientras nos sirva para lo de arriba, o hasta que lo borres.</li>
+    <li><strong>Borrar mis datos:</strong> en Ajustes, «Borrar mis datos». Quita de todas tus pizarras el identificador, la zona y esos datos; la pizarra queda como en la sección 4.4, sin nada que la una a ti. Un toque, sin preguntas.</li>
+    <li><strong>Menores de 18:</strong> nada de esto se envía.</li>
+  </ul>
+
+  <h3>4.6 Dictar el entreno por voz o texto (opcional)</h3>
+  <p>Si eliges «Por voz o texto», puedes grabar hasta 90 segundos con el micrófono o escribir el entreno. La grabación se envía a nuestro servicio en <strong>Cloudflare</strong> (Cloudflare, Inc.), que la pasa a texto con un modelo de reconocimiento de voz que ejecuta la propia Cloudflare (Workers AI). <strong>No guardamos el audio:</strong> se borra del móvil al enviarlo y nuestro servicio no lo almacena. El texto aparece en la app para que lo corrijas y, cuando pulsas «Rellenar el entreno», se envía a <strong>Anthropic</strong> (Anthropic, PBC), que con su IA Claude lo convierte en un entreno; Anthropic no entrena sus modelos con él y lo borra en <strong>30 días como mucho</strong>, salvo que lo necesite para investigar un abuso o lo exija la ley.</p>
+  <ul>
+    <li><strong>Qué guardamos:</strong> nunca el audio. Si vino de voz o de texto y, con 18 o más y visto el aviso, el texto (lo que escribes o lo que transcribió la voz); y el entreno que sale (formato, movimientos y cifras), sin tu nombre ni tu cuenta, con los mismos fines y plazo que la sección 4.4. Con 18 o más, también lo de la sección 4.5. No dictes nombres ni datos de otras personas.</li>
+    <li><strong>Tope diario:</strong> para limitar las grabaciones por día usamos el identificador aleatorio de la app de forma cifrada, solo durante ese día, y no se guarda con el audio ni con el texto. No usamos tu voz para identificarte.</li>
+    <li><strong>Base legal:</strong> la prestación del servicio que pides (artículo 6.1.b del RGPD) y, para el texto y el entreno guardados, nuestro interés legítimo en mejorar la lectura (artículo 6.1.f). Cloudflare y Anthropic actúan como encargados, igual que en la sección 4.2.</li>
+    <li><strong>Menores de 14 años:</strong> no está disponible.</li>
+  </ul>
+
+  <h3>4.7 Estadísticas agregadas y anónimas</h3>
+  <p>Guardamos tus lecturas y tus notas para mejorar la lectura y nuestros productos. Con ellos también elaboramos <strong>estadísticas agregadas y anónimas</strong> del entrenamiento (por ejemplo, qué se entrena por país o región, y cuándo). Esas estadísticas no te identifican ni se pueden vincular contigo: solo publicamos cifras que agrupan a 10 personas o más, sin fotos, textos ni identificadores. Si algún día quisiéramos usar tus datos de otra forma, te lo pediremos antes.</p>
+
+  <h3>4.8 Sugerencias y fallos («Cuéntanos»)</h3>
+  <p>Si usas «Cuéntanos», recibimos tu texto, las capturas que elijas, el tipo de mensaje, la versión de la app, el sistema y el idioma. No lo unimos a tu identificador. Solo lo usamos para mejorar Wodpost y lo borramos a los 90 días. Base: nuestro interés legítimo en arreglar la app (artículo 6.1.f del RGPD). Si eres menor de 14 años, solo puedes mandar texto.</p>
+
+  <h3 id="video-ia">4.9 Vídeo automático con IA (opcional, solo Android)</h3>
+  <p><strong>Solo Android: la app de iPhone de la App Store no tiene esta función.</strong></p>
+  <p>Si usas «Vídeo con IA», subes hasta 3 clips de tu entreno a nuestro servicio en <strong>Cloudflare</strong> (Cloudflare, Inc.). Allí un programa detecta la postura del cuerpo para contar tus repeticiones y monta un vídeo vertical. No usamos reconocimiento facial ni identificamos a nadie: los puntos de postura solo sirven para contar y se descartan al terminar, salvo que aceptes el entrenamiento (sección 4.10). Para elegir los mejores momentos, enviamos algunas imágenes fijas de tus clips, reducidas y sin datos del dispositivo, a <strong>Anthropic</strong> (Anthropic, PBC), cuyo modelo de IA Claude las analiza. Anthropic no entrena sus modelos con ellas y las borra en <strong>30 días como mucho</strong>, salvo que las necesite más tiempo para investigar un abuso de su política de uso o lo exija la ley.</p>
+  <p><strong>Cuánto tiempo:</strong> tus clips tal como los grabaste se borran en cuanto el vídeo está montado; si el montaje falla o lo dejas a medias, en unas 3 horas (4 como mucho). El vídeo final, los clips recortados y el plan del montaje (lo que detectó la IA) se borran a los <strong>7 días</strong>. Puedes borrarlo todo antes con «Borrar mis datos», en Ajustes.</p>
+  <p><strong>Sonido original:</strong> si lo activas, guardamos también el sonido de tus clips, con las voces y la música que se oigan, solo para mezclarlo con la música del vídeo. No lo analizamos y se borra con el vídeo. Si no lo activas, quitamos el sonido al subir.</p>
+  <p><strong>Versiones de prueba de iPhone (TestFlight):</strong> el vídeo, los clips recortados y el plan del montaje se guardan hasta que los borres con «Borrar mis datos» (con menos de 18 años, 30 días como mucho). La versión reducida de un vídeo largo se borra a las 24 horas. La versión de iPhone de la App Store no incluye el vídeo con IA.</p>
+  <p><strong>Base legal:</strong> la prestación del servicio que pides (art. 6.1.b RGPD). Si en tus clips salen otras personas, tratamos su imagen solo para montar tu vídeo, sin identificarlas ni guardarlas, por nuestro interés legítimo en prestarte el servicio con el mínimo de datos (art. 6.1.f). Como no podemos saber quiénes son, les informamos con esta política. Compartir el vídeo en tus redes lo decides tú, y es tu responsabilidad tener el permiso de quien salga.</p>
+  <p><strong>Encargados y transferencias:</strong> Cloudflare y Anthropic tratan los datos como encargados, con contrato (art. 28 RGPD) y con cláusulas contractuales tipo de la Comisión Europea (y, en Cloudflare, el Marco de Privacidad de Datos UE-EE. UU.) para las transferencias a EE. UU.</p>
+  <p><strong>Edad:</strong> no está disponible para menores de 14 años. En Android, de 14 a 17 años solo con Premium.</p>
+
+  <h3 id="video-ia-entreno">4.10 Entrenar el vídeo con IA (opcional, solo en Android y para mayores de 18)</h3>
+  <p>En Android, el vídeo con IA todavía está aprendiendo: puede contar mal o cortar donde no toca, y puedes corregirlo. Puedes usarlo <strong>gratis si nos dejas usar tus clips para entrenarlo</strong>, o con <strong>Premium</strong> sin ceder nada (el mismo vídeo y el mismo número de vídeos). El editor manual sigue siendo gratis y no sube nada.</p>
+  <p><strong>Qué guardamos si aceptas:</strong> al montar tu vídeo, guardamos una copia de tus clips en la que <strong>solo sales tú</strong>, con tu cara difuminada, sin sonido y sin metadatos de ubicación, en calidad reducida. La imagen se recorta a tu zona y el resto queda en negro. Solo guardamos los trozos en los que estamos seguros de que sales tú y no hay nadie más cerca; los demás trozos se quitan (no se guardan), y si queda muy poco o algo falla, no guardamos nada de ese clip. Revisamos muestras a mano: si aun así vemos a otra persona, borramos esa copia. También guardamos los puntos de tu postura, los cortes y repeticiones que corrijas, tu valoración del vídeo (👍/👎, qué falló y cuántas repeticiones hiciste) y la prueba de que aceptaste (versión del texto y fecha).</p>
+  <p><strong>Para qué:</strong> solo para entrenar y probar el editor de vídeo de Wodpost (detectar cortes y contar repeticiones). No lo usamos para reconocer a nadie ni para sacar conclusiones sobre tu salud, no lo juntamos con tus pizarras ni con tus datos para las calorías, y no lo vendemos ni lo cedemos a nadie. <strong>Nunca lo enviamos a Anthropic.</strong></p>
+  <p><strong>Cómo y dónde:</strong> lo asociamos a un código aleatorio de tu instalación, cifrado, no a tu nombre. Lo guardamos en <strong>Cloudflare</strong> (encargado de tratamiento, almacenamiento en la UE) <strong>12 meses</strong> como mucho.</p>
+  <p><strong>Base legal:</strong> tu consentimiento (art. 6.1.a RGPD), con una casilla aparte que viene desmarcada.</p>
+  <p><strong>Retirarlo:</strong> cuando quieras, en Ajustes &gt; «Usar mis clips para entrenar el editor», con un toque y sin perder los vídeos ya hechos. Desde entonces no guardamos nada más y borramos lo guardado en <strong>30 días</strong> como mucho, también de nuestras copias de entrenamiento. Retirarlo no afecta a lo que hicimos antes (art. 7.3 RGPD). Los modelos ya entrenados no guardan tus clips ni permiten reconstruirlos, así que no se borran; los siguientes entrenamientos ya no usan tus datos. «Borrar mis datos» también lo borra, y lo mismo pasa si cambias tu edad a menos de 18.</p>
+  <p><strong>La prueba de que aceptaste</strong> (código cifrado, versión del texto y fechas, sin nada de tus clips) la guardamos mientras el permiso esté activo y hasta 3 años después de retirarlo, bloqueada, solo para poder demostrarlo ante una reclamación.</p>
+  <p><strong>Si desinstalas la app:</strong> guarda antes tu código en Ajustes &gt; «Mi código de datos» y escríbenos a hola@mosaicolab.app para pedir una copia o el borrado. Si no, se borra solo a los 12 meses.</p>
+  <p><strong>Valoraciones sin entrenamiento:</strong> si usas el vídeo con Premium y no aceptas, tu 👍/👎 solo se cuenta en las estadísticas anónimas (sección 7), sin tus clips ni ningún código.</p>
+
+  <h3 id="coach-ia">4.11 WOD con IA: «Coach IA» (opcional, solo Android, 14 o más)</h3>
+  <p>En «¿Qué hago hoy?» puedes pedir que una IA te proponga un entreno para hoy. No se envía nada hasta que lo pides y aceptas el aviso «Antes de proponerte un WOD».</p>
+  <p><strong>Qué envía tu móvil.</strong> Tu móvil calcula un resumen de tus últimos 14 días: cuántos entrenos has hecho, cuántas veces has trabajado cada grupo muscular, los días sin cada tipo de movimiento (tirón, empuje, piernas…), formatos, duración media, los movimientos que más haces y con cuáles tienes una carga apuntada, sin los kilos. Lo envía junto con tus respuestas de hoy (tiempo, sitio, intensidad, qué te apetece y lo que prefieres no hacer, sin preguntarte el motivo), el idioma, la unidad (kg o lb) y, si pides otro, los movimientos del WOD anterior para no repetirlos. No se envían tus entrenos completos, tus resultados, fotos, tu nombre, tu edad ni tus datos para las calorías.</p>
+  <p><strong>Quién lo recibe.</strong> Nuestro servicio en Cloudflare lo comprueba y lo reenvía a Anthropic para que su IA, Claude, escriba el WOD. A Anthropic solo le llegan el resumen y las respuestas, sin ningún identificador. Las cargas que ves en el WOD las pone tu móvil a partir de tu historial: los kilos no salen de tu móvil.</p>
+  <p><strong>Qué guardamos.</strong> Ni el resumen ni el WOD. Para contar tu WOD gratis de la semana y los topes de uso, nuestro servicio recibe el código aleatorio de tu instalación y, si tienes Premium, el justificante de compra de Google Play, que se comprueba con Google sin guardarlo. Solo guardamos contadores con una huella cifrada (HMAC) de esos datos. La clave de la huella se crea al azar para cada día, semana o mes y se borra con sus contadores: los de la semana, el lunes a las 00:00 (UTC); los del día, a medianoche (UTC); y los del mes, el día 1. Para frenar abusos usamos tu red (dirección IP) solo en memoria, sin guardarla.</p>
+  <p><strong>Gratis y Premium.</strong> 1 WOD gratis por semana en cada instalación. Si un día se acaba el cupo gratis de todos, te lo decimos y no gastas el tuyo; si el fallo es nuestro, tampoco. Con Premium, hasta 5 WODs al día y 40 al mes. El Coach IA está en pruebas: puede cambiar o dejar de ofrecerse.</p>
+  <p><strong>Anthropic</strong> no entrena sus modelos con estos datos y los borra en 30 días como mucho, salvo que los necesite para investigar un incumplimiento de sus normas de uso o que lo exija la ley.</p>
+  <p><strong>Base legal.</strong> El servicio que pides (art. 6.1.b RGPD) y, por si el resumen se considerara un dato de salud, tu consentimiento explícito (art. 9.2.a), que puedes retirar cuando quieras en Ajustes («WOD con IA»); retirarlo no afecta a lo que ya se envió. Los contadores, para darte el servicio con sus topes (art. 6.1.b) y para evitar abusos (art. 6.1.f).</p>
+  <p><strong>Encargados y transferencias.</strong> Cloudflare, Inc. y Anthropic, PBC, con contrato (art. 28 RGPD). Pueden tratar datos en EE. UU.: cláusulas contractuales tipo y, en Cloudflare, también el Marco de Privacidad de Datos UE-EE. UU.</p>
+  <p><strong>Perfilado.</strong> El resumen analiza tus hábitos de entreno para proponerte algo, pero no toma decisiones con efectos jurídicos ni parecidos (art. 22 RGPD): tú decides si lo haces.</p>
+  <p><strong>Edad.</strong> Solo con 14 años o más. Por debajo, o sin responder a la pregunta de edad, no aparece.</p>
+  <p><strong>Es IA.</strong> El WOD es una sugerencia general generada por IA: puede equivocarse y no es consejo médico. Escala lo que necesites y, si algo te duele, para.</p>
+  <p><strong>Estadísticas.</strong> Contamos pasos del Coach IA sin identificador (sección 7).</p>
+
+  <h2>5. Anuncios</h2>
+  <h3>5.1 Cuándo hay anuncios</h3>
+  <ul>
+    <li><strong>Vídeo con recompensa (lo eliges tú):</strong> cuando ya has usado la lectura gratis del día, puedes ver un vídeo para leer otra foto en la nube, o escribir el entreno a mano sin vídeo.</li>
+    <li><strong>A pantalla completa:</strong> como mucho <strong>uno al día</strong>, al volver después de compartir una tarjeta, y nunca la primera vez que compartes.</li>
+    <li><strong>No hay ningún anuncio</strong> con Premium, ni si tienes menos de 14 años.</li>
+    <li>Cuándo sale un anuncio no depende de ningún dato tuyo, solo de las reglas de arriba y de tu edad.</li>
+  </ul>
+
+  <h3>5.2 Quién los sirve y qué recoge</h3>
+  <p><strong>Google</strong> (Google Ireland Ltd. y Google LLC) sirve los anuncios con AdMob y nos da el formulario de consentimiento (UMP). Políticas: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> y <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Dentro de la app no usamos otras redes de anuncios. La medición de nuestros propios anuncios fuera de la app (TikTok y Meta) se explica en la sección 5.5.</p>
+  <p>El programa (SDK) de Google que va dentro de la app, <strong>no nuestro código</strong>, puede recoger: el identificador de publicidad de Apple (IDFA), <strong>solo si tienes 18 años o más y lo permites</strong>; el identificador de proveedor (IDFV); la ubicación aproximada deducida de la IP (nunca el GPS); datos técnicos del dispositivo; qué anuncios has visto o tocado; y datos de diagnóstico del SDK.</p>
+  <p><strong>Lo que nuestro código nunca envía a Google:</strong> tus entrenos, tus fotos, tu peso, tu edad ni si has comprado. Solo le indicamos la clasificación máxima de contenido de los anuncios (PG) y si deben ser no personalizados.</p>
+
+  <h3>5.3 Base legal, transferencias y plazo</h3>
+  <ul>
+    <li><strong>Guardar o leer información en tu móvil para los anuncios:</strong> tu consentimiento (artículo 22.2 de la LSSI).</li>
+    <li><strong>Anuncios personalizados (solo 18 o más):</strong> tu consentimiento (artículo 6.1.a del RGPD) y, en iPhone, tu permiso en el aviso de Apple (ATT).</li>
+    <li><strong>Anuncios no personalizados o limitados, fraude, frecuencia y seguridad:</strong> lo que elijas en el formulario, según el marco TCF de IAB Europe.</li>
+    <li>Google puede tratar datos en Estados Unidos, con el Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo. El plazo lo decide Google según su política.</li>
+  </ul>
+
+  <h3>5.4 Cómo decides tú</h3>
+  <ul>
+    <li><strong>18 o más:</strong> ves el formulario de consentimiento de Google (en Europa, con «Aceptar» y «Rechazar» del mismo peso) y, después, una pantalla breve y el aviso de Apple para permitir el rastreo. Si no lo permites, la app funciona igual y los anuncios no son personalizados.</li>
+    <li><strong>De 14 a 17:</strong> ves el formulario de Google, pero <strong>no</strong> el aviso de rastreo de Apple, y tus anuncios son <strong>siempre no personalizados</strong> (artículo 28 del Reglamento de Servicios Digitales).</li>
+    <li>Puedes cambiar el permiso de rastreo en <strong>Ajustes de iOS &gt; Privacidad y seguridad &gt; Rastreo</strong>. Retirar el consentimiento no afecta a lo que se hizo antes con él.</li>
+  </ul>
+
+  <h3>5.5 Medición de instalaciones de nuestros anuncios (solo Android, 18 o más)</h3>
+<p>Si tienes Wodpost en <strong>Android</strong>, has indicado que tienes <strong>18 años o más</strong> y has aceptado los anuncios personalizados en el formulario de consentimiento, la app usa el servicio de medición <strong>AppsFlyer</strong> (AppsFlyer Ltd. y sus filiales). Sirve para saber si instalaste Wodpost desde un anuncio nuestro en <strong>TikTok</strong> o <strong>Meta</strong> (Instagram y Facebook) y así dejar de gastar en los anuncios que no funcionan. Si no cumples todo eso, el programa ni se carga.</p>
+<ul>
+<li><strong>Qué recibe AppsFlyer:</strong> el identificador de publicidad de Android, la referencia de instalación de Google Play, la dirección IP, el modelo y la versión del sistema, el idioma, el país, la versión de la app y un identificador que asigna el propio AppsFlyer. Solo cuando instalas o abres la app.</li>
+<li><strong>Qué no recibe:</strong> tus fotos, pizarras, lecturas, entrenos, notas, peso, sexo, año de nacimiento, calorías, compras ni tu franja de edad. No enviamos eventos de lo que haces en la app.</li>
+<li><strong>Con quién se comparte:</strong> AppsFlyer actúa por encargo nuestro. TikTok y Meta reciben o comparan esos datos para saber si la instalación vino de su anuncio y pueden tratarlos como responsables propios, según sus políticas: <a href="https://www.appsflyer.com/privacy-policy/">appsflyer.com/privacy-policy</a>, <a href="https://www.tiktok.com/legal/page/global/privacy-policy/es">tiktok.com/legal</a> y <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>. Nosotros no usamos nada de esto dentro de la app (ni para anuncios, ofertas ni dificultad) y no lo vendemos.</li>
+<li><strong>Base legal:</strong> tu consentimiento (artículo 6.1.a del RGPD y artículo 22.2 de la LSSI).</li>
+<li><strong>Transferencias:</strong> AppsFlyer, TikTok y Meta pueden tratar datos fuera del Espacio Económico Europeo, con las garantías que indican en sus políticas.</li>
+<li><strong>Cuánto tiempo:</strong> el que fija AppsFlyer en su política; en nuestra configuración no se guardan datos más allá de lo necesario para medir.</li>
+<li><strong>Retirarlo:</strong> en Ajustes &gt; «Opciones de privacidad de los anuncios» (cambia lo que aceptaste) o cambiando tu franja de edad. La medición se detiene al momento, pero lo ya enviado no se recupera: para que lo borremos, escríbenos a <a href="mailto:hola@mosaicolab.app">hola@mosaicolab.app</a> con tu identificador de publicidad (en Android, Ajustes &gt; Google &gt; Anuncios) y trasladamos la petición a AppsFlyer. También puedes restablecer ese identificador en Android.</li>
+<li><strong>Menores de 18 e iPhone:</strong> no se activa. En iPhone no se usa este servicio.</li>
+</ul>
+<h2>6. Premium: compras y suscripciones</h2>
+  <p>Premium quita los anuncios y la marca de Wodpost de tus tarjetas y da hasta 10 lecturas al día en la nube. Puede ser una suscripción anual, una mensual o un pago único, a los precios que te muestra la tienda.</p>
+  <p><strong>Prueba gratis de 7 días del plan anual</strong> (igual en iPhone y Android): con 18 o más, la app la ofrece a partir del día siguiente a tu primera tarjeta, nunca el mismo día; de 14 a 17, solo aparece si entras tú en Premium (sección 9). Si no cancelas antes de que acabe, la tienda cobra el plan anual; dos días antes la app te avisa con la fecha y el importe y, si lo permites, con una notificación en el móvil. La prueba y el cobro los gestiona la tienda: nosotros no vemos tus datos de pago.</p>
+  <ul>
+    <li><strong>El pago lo gestiona Apple (iPhone) o Google Play (Android).</strong> Nosotros <strong>no vemos</strong> tu nombre, tu cuenta ni tus datos de pago (<a href="https://www.apple.com/es/legal/privacy/">apple.com/es/legal/privacy</a>, <a href="https://policies.google.com/privacy?hl=es">policies.google.com/privacy</a>).</li>
+    <li>La app guarda en tu móvil el estado de tu compra y su justificante (el firmado por Apple o el token de compra de Google Play), y lo comprueba con la tienda, también al pulsar «Restaurar compras». En Android, el token solo se envía a nuestro servicio de lectura, que se lo pregunta a Google Play únicamente para comprobar que tu Premium está activo; no lo registramos, no lo usamos para nada más y no lo compartimos con nadie salvo con Google Play, que lo emitió. Para limitar el uso diario guardamos, como máximo 24 horas, una huella irreversible del token (no el token). No usamos ningún servicio de compras de terceros.</li>
+    <li><strong>Cancelar y reembolsos:</strong> en los ajustes de tu cuenta de Apple o en Google Play &gt; Pagos y suscripciones &gt; Suscripciones. Los reembolsos los gestiona la tienda: Apple en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>; Google Play desde su historial de pedidos.</li>
+    <li>En Android, Premium incluye 1 vídeo con IA al día, como la vía gratis, sin ceder tus clips, más 10 extra al mes (sección 4.10).</li>
+    <li><strong>Base legal:</strong> cumplir lo que has comprado (artículo 6.1.b del RGPD).</li>
+  </ul>
+
+  <h2>7. Analítica</h2>
+  <p><strong>No usamos analítica de terceros</strong>: ningún SDK de analítica. Solo enviamos las estadísticas anónimas de uso de abajo, que puedes apagar. Aparte está la medición de instalaciones de anuncios de la sección 5.5 (solo Android, 18 o más, con consentimiento), que no incluye nada de lo que haces en la app. Si algún día enviamos más, lo diremos aquí antes y cambiaremos la fecha de arriba.</p>
+  <p><strong>Estadísticas anónimas de uso en iPhone.</strong> Si tienes 14 años o más, la app nos avisa una sola vez de algunos pasos: que la abriste por primera vez, que registraste tu primer entreno (y si fue con foto, galería, voz, texto o a mano), que guardaste o compartiste una tarjeta, que viste o compraste Premium (sin plan ni precio) y si volviste el día siguiente, la primera semana o el primer mes. Cada aviso lleva solo ese paso, si usas iPhone o Android y la versión de la app. No guardamos tu IP ni ningún identificador. Lo guardamos en Cloudflare, sumado por día, durante 90 días, y solo lo usamos para ver dónde se atasca la gente y mejorar Wodpost. Nunca lo unimos a tus pizarras ni a otros datos, ni se lo damos a nadie. En tu móvil se guarda qué pasos ya se enviaron y el día en que abriste la app por primera vez, solo para no repetirlos. Base: nuestro interés legítimo en mejorar la app (art. 6.1.f RGPD). Puedes apagarlo cuando quieras en Ajustes &gt; «Enviar estadísticas anónimas de uso».</p>
+  <p><strong>Estadísticas anónimas de uso en Android (solo Android; no están en la app de iPhone).</strong> Si tienes 14 años o más, la app nos envía avisos cortos sobre cómo la usas:</p>
+  <ul>
+    <li>qué pantallas y funciones abres (por ejemplo, registrar un entreno, la tarjeta, el editor de vídeo de Android, el historial o los ajustes);</li>
+    <li>qué eliges de nuestras listas (cómo registras, estilo, fondo, música de la app, dónde compartes);</li>
+    <li>si algo falla (solo el tipo de fallo);</li>
+    <li>qué anuncios se muestran o no cargan y si cierras la app justo después;</li>
+    <li>si ves la oferta de Premium, desde dónde y si la tocas o la cierras, qué plan tocas y cómo acaba la compra (sin precio ni importe);</li>
+    <li>cuánto dura cada uso y cuánto estás en algunas pantallas (en tramos, no la cifra exacta);</li>
+    <li>qué botones principales tocas (por ejemplo, hacer foto, compartir o abrir el historial);</li>
+    <li>qué haces con la lectura de la pizarra (si la aceptas, cuántas cosas corriges en tramos, si repites la foto o la descartas);</li>
+    <li>si llegas al tope de lecturas gratis y si ves el anuncio para conseguir una más;</li>
+    <li>si rellenas o te saltas los datos para las calorías (solo si rellenaste cada uno, nunca el valor);</li>
+    <li>si das o no permiso de cámara y de avisos cuando la app te lo pide;</li>
+    <li>si vuelves los días siguientes;</li>
+    <li>del Coach IA (sección 4.11), por día y sin identificador: cuántas veces se ve y se abre su tarjeta, cuántos WODs se proponen (con historial o sin él) y cuántos se hacen («Lo hago»), cuántos resultados se apuntan (nunca el resultado), cuántas instalaciones piden un segundo WOD en 14 días (un aviso único por instalación) y cuántas personas ven la pantalla de Premium o empiezan la prueba desde el coach. Lo guarda el servicio del Coach IA en Cloudflare durante 90 días y se apaga con el mismo interruptor de Ajustes.</li>
+  </ul>
+  <p>Cada aviso lleva solo ese dato, si usas iPhone o Android y la versión de la app. El aviso diario lleva además la semana en que instalaste la app y los días que han pasado. Nunca enviamos lo que escribes, tus fotos, tus pesos ni tus entrenos, ni ningún identificador tuyo o de tu móvil, y no guardamos tu IP. Lo guardamos en Cloudflare, que lo trata solo por encargo nuestro, durante 3 meses, y lo miramos sumado por día. Solo lo usamos para ver qué se usa, dónde se atasca la gente y cómo afectan los anuncios, y así mejorar Wodpost. Nunca lo unimos a tus pizarras ni a otros datos, no lo usamos para mostrarte anuncios ni para personalizar nada y no se lo damos a nadie. En tu móvil se guarda, solo para esto, el día en que abriste la app por primera vez (13 meses como mucho) y qué avisos de una sola vez ya se enviaron. Base: nuestro interés legítimo en mejorar la app (art. 6.1.f RGPD). Puedes apagarlo cuando quieras en Ajustes &gt; «Enviar estadísticas anónimas de uso»: deja de enviarse al momento.</p>
+
+  <h2>8. Actualizaciones de la app</h2>
+  <p>En <strong>Android</strong>, al abrirse, la app puede comprobar si hay una actualización pequeña en los servidores de <strong>Expo</strong> (650 Industries, Inc., Estados Unidos). Esa petición lleva datos técnicos: la dirección IP, la plataforma, la versión de la app y un identificador aleatorio de la instalación. Sirve solo para descargar la actualización. <strong>Base legal:</strong> nuestro interés legítimo en que la app funcione y sea segura (artículo 6.1.f del RGPD). Su política: <a href="https://expo.dev/privacy">expo.dev/privacy</a>. <strong>En iPhone, la versión de la App Store no hace esta comprobación ni descarga estas actualizaciones:</strong> las versiones nuevas llegan solo a través de la App Store.</p>
+
+  <h2>9. Menores y edad</h2>
+  <p>Wodpost <strong>no está dirigida a niños</strong>. Al empezar te preguntamos tu franja de edad; la respuesta es obligatoria y solo se guarda en tu móvil.</p>
+  <ul>
+    <li><strong>Menos de 14 años:</strong> no hay lectura ni dictado en la nube y no se inicia ningún programa de anuncios ni de medición: ni formulario, ni aviso de rastreo, ni anuncios. Lo único que nos puede llegar es lo que decidas mandarnos en «Cuéntanos»: tu texto (sin capturas) y los datos técnicos de la sección 4.8. En Android, la comprobación de actualizaciones de la sección 8 funciona igual a cualquier edad. Puedes escribir tus entrenos a mano. No se ofrece ninguna compra; solo «Restaurar compras».</li>
+    <li><strong>De 14 a 17:</strong> nube, anuncios siempre no personalizados, sin aviso de rastreo de Apple y sin medición de instalaciones (sección 5.5). En compras, los mismos planes que con 18 o más (suscripción anual, mensual o pago único), sin ofertas que aparezcan solas; si empiezas la prueba gratis, la app te avisa antes del cobro (sección 6).</li>
+    <li><strong>Contenido de los anuncios:</strong> pedimos a Google como mucho la categoría <strong>PG</strong> (puede requerir la orientación de los padres): no son anuncios «para todos los públicos». El filtro de Google no es perfecto. Si ves algo inapropiado, escríbenos con una captura.</li>
+    <li>En Android, el vídeo con IA gratis a cambio de entrenar solo está disponible para mayores de 18 (sección 4.10).</li>
+    <li>El Coach IA (sección 4.11) no está disponible por debajo de 14 años.</li>
+    <li>Cumplimos la normativa de protección de menores y de datos aplicable. Si eres padre, madre o tutor y crees que se han tratado datos de un menor, escríbenos.</li>
+  </ul>
+
+  <h2>10. Tus derechos</h2>
+  <p>Tienes derecho a acceder a tus datos, rectificarlos, suprimirlos y portarlos, a limitar su tratamiento, a oponerte a él y a retirar tu consentimiento (artículos 15 a 22 del RGPD).</p>
+  <ul>
+    <li><strong>Datos de tu móvil:</strong> los controlas tú y se borran al borrarlos en la app o al desinstalarla. Como no nos llegan, no podemos consultarlos ni borrarlos por ti.</li>
+    <li><strong>Fotos leídas en la nube:</strong> con 18 o más, «Borrar mis datos» en Ajustes quita el identificador, la zona y tus datos de todas (sección 4.5). Para borrar una foto concreta, dinos el día y la hora aproximada; para lo que guarda Anthropic hasta 30 días, escríbenos y lo gestionamos.</li>
+    <li><strong>Datos de anuncios:</strong> desactiva el rastreo en los ajustes de iOS y, para lo ya recogido, dirígete a Google. Para la medición de instalaciones en Android, mira la sección 5.5.</li>
+    <li><strong>Cómo ejercerlos:</strong> escribe a <a href="mailto:hola@mosaicolab.app">hola@mosaicolab.app</a>. Respondemos en un mes como máximo.</li>
+    <li><strong>Reclamación:</strong> ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">www.aepd.es</a>) o la autoridad de tu país. En el Reino Unido, ante la ICO (<a href="https://ico.org.uk">ico.org.uk</a>).</li>
+    <li><strong>Estados Unidos:</strong> no vendemos tus datos personales. En Android, con 18 o más, compartir tu identificador de publicidad con AppsFlyer, TikTok y Meta para medir anuncios puede considerarse «compartir» para publicidad según algunas leyes estatales; solo ocurre con tu consentimiento y lo detienes como dice la sección 5.5. A menores de 18 nunca se les muestran anuncios personalizados, y la app no recoge a sabiendas datos de menores de 13.</li>
+  </ul>
+
+  <h2>11. Seguridad</h2>
+  <p>No tenemos cuentas ni guardamos tu nombre con tus entrenos. La foto viaja cifrada (HTTPS), nuestro servicio no guarda tu IP y lo guardado (sección 4.4) está cifrado en reposo en el almacenamiento de Cloudflare (AES-256), no lleva ubicación ni metadatos de la foto y solo lo puede ver nuestro equipo. Las copias para entrenar se guardan en un almacén aparte, en la UE, sin acceso público y solo para el equipo. Los datos de la app están protegidos por la seguridad de tu móvil.</p>
+
+  <h2>12. Cambios en esta política</h2>
+  <p>Si cambiamos algo importante, actualizaremos esta página, cambiaremos la fecha de arriba y, si hace falta tu consentimiento, te lo volveremos a pedir en la app.</p>
+
+  <h2>13. Contacto</h2>
+  <p><a href="mailto:hola@mosaicolab.app">hola@mosaicolab.app</a> · <a href="/aviso-legal/">Aviso legal</a></p>
+</main>
+
+<footer class="sitio caja">
+  Wodpost es una app de <a href="/">Mosaico Lab</a> · <a href="/aviso-legal/">Aviso legal</a>. Esta web no usa cookies. Cuenta las visitas de forma anónima, sin datos personales (Cloudflare Web Analytics).
+</footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "36771d31c3d949fb8e5f091a1cb186a2"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
